@@ -67,8 +67,16 @@ export function assertSafeOllamaUrl(rawUrl: string): URL {
     throw new Error('Local Ollama endpoint must use http://.');
   }
   const host = parsed.hostname.toLowerCase();
-  if (host !== 'localhost' && host !== '127.0.0.1' && host !== '::1' && host !== '[::1]') {
-    throw new Error('Local Ollama endpoint is restricted to localhost / 127.0.0.1 for data privacy.');
+  if (
+    host !== 'localhost' &&
+    host !== '127.0.0.1' &&
+    host !== '::1' &&
+    host !== '[::1]' &&
+    host !== 'host.docker.internal'
+  ) {
+    throw new Error(
+      'Ollama endpoint is restricted to localhost, 127.0.0.1, or host.docker.internal for local privacy.',
+    );
   }
   return new URL(`${parsed.protocol}//${parsed.host}`);
 }

@@ -63,6 +63,11 @@ class Settings:
 
 
 def get_settings() -> Settings:
+    default_ollama_url = (
+        "http://host.docker.internal:11434"
+        if Path("/.dockerenv").exists()
+        else "http://localhost:11434"
+    )
     settings = Settings(
         base_dir=BASE_DIR,
         db_path=_resolve_path("DB_PATH", "data/db/leads.db"),
@@ -70,8 +75,8 @@ def get_settings() -> Settings:
         exports_dir=_resolve_path("EXPORTS_DIR", "data/exports"),
         reports_dir=_resolve_path("REPORTS_DIR", "data/reports"),
         logs_dir=_resolve_path("LOGS_DIR", "data/logs"),
-        ollama_base_url=os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434").rstrip("/"),
-        ollama_model=os.environ.get("OLLAMA_MODEL", "qwen2.5:3b"),
+        ollama_base_url=os.environ.get("OLLAMA_BASE_URL", default_ollama_url).rstrip("/"),
+        ollama_model=os.environ.get("OLLAMA_MODEL", "llama3.2:1b").strip() or "llama3.2:1b",
         ollama_timeout_seconds=int(os.environ.get("OLLAMA_TIMEOUT_SECONDS", "60")),
         sam_gov_api_key=os.environ.get("SAM_GOV_API_KEY", "").strip(),
         socrata_app_token=os.environ.get("SOCRATA_APP_TOKEN", "").strip(),

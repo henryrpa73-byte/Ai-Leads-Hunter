@@ -21,11 +21,15 @@ import type {
   VerificationStatus,
 } from '../src/types/lead.ts';
 
+const IS_DOCKER_RUNTIME = fs.existsSync('/.dockerenv');
+
 const DEFAULT_OLLAMA_SETTINGS: OllamaSettings = {
-  enabled: false,
-  baseUrl: process.env.OLLAMA_BASE_URL || 'http://localhost:11434',
-  model: process.env.OLLAMA_MODEL || '',
-  timeoutMs: 25000,
+  enabled: process.env.OLLAMA_ENABLED !== 'false',
+  baseUrl:
+    process.env.OLLAMA_BASE_URL?.trim() ||
+    (IS_DOCKER_RUNTIME ? 'http://host.docker.internal:11434' : 'http://localhost:11434'),
+  model: process.env.OLLAMA_MODEL?.trim() || 'llama3.2:1b',
+  timeoutMs: Math.min(60000, Math.max(5000, Number(process.env.OLLAMA_TIMEOUT_MS) || 30000)),
 };
 
 function strongerVerif(a: VerificationStatus, b: VerificationStatus): VerificationStatus {
@@ -967,9 +971,12 @@ export class LeadDatabase {
   }
 
   getOllamaSettings(): OllamaSettings {
+    const stored = this.getSetting<Partial<OllamaSettings>>('ollama_settings', {});
     return {
       ...DEFAULT_OLLAMA_SETTINGS,
-      ...this.getSetting<Partial<OllamaSettings>>('ollama_settings', {}),
+      ...stored,
+      baseUrl: stored.baseUrl?.trim() || DEFAULT_OLLAMA_SETTINGS.baseUrl,
+      model: stored.model?.trim() || DEFAULT_OLLAMA_SETTINGS.model,
     };
   }
 

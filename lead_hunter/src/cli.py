@@ -11,6 +11,7 @@ from .agents.company_research import research_company_websites
 from .agents.discovery_permits import discover_permits
 from .agents.discovery_sam import discover_sam_opportunities
 from .agents.discovery_usaspending import discover_usaspending
+from .agents.ollama_ai import analyze_lead_with_ollama, test_ollama_connection
 from .config import get_settings
 from .database import LeadDatabase
 from .importer import export_leads_csv, export_leads_xlsx, import_file
@@ -75,6 +76,13 @@ def build_parser() -> argparse.ArgumentParser:
 
     web = sub.add_parser("research-websites", help="Respectfully find websites, phones & emails for leads")
     web.add_argument("--limit", type=int, default=15, help="Max leads to inspect")
+
+    t_ai = sub.add_parser("test-ollama", help="Test local Ollama connectivity and model availability")
+    t_ai.add_argument("--model", default="", help="Override configured Ollama model")
+    t_ai.add_argument("--no-prompt", action="store_true", help="Skip test chat prompt")
+
+    a_ai = sub.add_parser("analyze-leads", help="Classify stored leads using local Ollama (or deterministic fallback)")
+    a_ai.add_argument("--limit", type=int, default=10, help="Max leads to analyze")
 
     return parser
 
@@ -226,6 +234,31 @@ def main(argv: list[str] | None = None) -> int:
             logger=logger,
         )
         print(json.dumps(res.__dict__, indent=2))
+        return 0
+
+    if args.command == "test-ollama":
+        model_name = args.model.strip() or settings.ollama_model
+        result = test_ollama_connection(
+            base_url=settings.ollama_base_url,
+            configured_model=model_name,
+            timeout_seconds=settings.ollama_timeout_seconds,
+            run_prompt=not args.no_prompt,
+        )
+        print(json.dumps(result, indent=2))
+        return 0 if result.get("ok") else 1
+
+    if args.command == "analyze-leads":
+        leads = db.get_all_leads()[: max(1, args.limit)]
+        analyzed = []
+        for item in leads:
+            res = analyze_lead_with_ollama(
+                item,
+                base_url=settings.ollama_base_url,
+                configured_model=settings.ollama_model,
+                timeout_seconds=settings.ollama_timeout_seconds,
+            )
+            analyzed.append({"lead_id": item.get("lead_id"), "company_name": item.get("company_name"), **res})
+        print(json.dumps({"count": len(analyzed), "results": analyzed}, indent=2))
         return 0
 
     return 1

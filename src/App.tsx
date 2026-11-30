@@ -288,11 +288,11 @@ export default function App() {
         if (aiResp.ok) {
           const aiData = await aiResp.json();
           if (aiData.settings?.enabled && aiData.reachable) {
-            setOllamaStatusLabel(`Ollama: ${aiData.settings.model || 'Ready'}`);
+            setOllamaStatusLabel(`Ollama: ${aiData.configuredModel || aiData.settings.model || 'Connected'}`);
           } else if (aiData.settings?.enabled) {
-            setOllamaStatusLabel('Ollama: Offline');
+            setOllamaStatusLabel('Ollama: Disconnected');
           } else {
-            setOllamaStatusLabel('Local Rules');
+            setOllamaStatusLabel('Ollama: Disabled');
           }
         }
       } catch {
@@ -2244,11 +2244,11 @@ export default function App() {
         onClose={() => setOllamaModalOpen(false)}
         onSettingsSaved={(settings, reachable) => {
           if (settings.enabled && reachable) {
-            setOllamaStatusLabel(`Ollama: ${settings.model || 'Ready'}`);
+            setOllamaStatusLabel(`Ollama: ${settings.model || 'Connected'}`);
           } else if (settings.enabled) {
-            setOllamaStatusLabel('Ollama: Offline');
+            setOllamaStatusLabel('Ollama: Disconnected');
           } else {
-            setOllamaStatusLabel('Local Rules');
+            setOllamaStatusLabel('Ollama: Disabled');
           }
         }}
       />

@@ -2,37 +2,58 @@
 
 100% free, open-source US construction lead discovery, qualification, deduplication, and outreach pipeline built for **Cost Bidding LLC** (construction estimating, quantity takeoffs, material takeoffs, residential/commercial/industrial estimating, architectural estimating support, and bid preparation).
 
-## Zero-Cost Architecture
+## Zero-Cost Local Ollama AI Architecture
 
-- **Zero Paid APIs & Zero Cloud AI Keys**: Operates completely free using public sources and deterministic + optional local AI logic.
+- **Zero Paid APIs & Zero Cloud AI Keys**: Connects directly to your local Ollama instance (`http://localhost:11434`) with default model **`llama3.2:1b`**. Never requires Gemini, OpenAI, or Anthropic API keys.
 - **Persistent SQLite Database (`data/db/leads_hunter.db`)**: Stores companies, contacts, projects, source evidence URLs, cross-session seen phone/email hashes, duplicate review relations, discovery jobs, verification history, scoring history, export logs, and settings using Node's built-in `node:sqlite`.
-- **Optional Local AI Engine (Ollama)**: Connects strictly to loopback `http://localhost:11434`, discovers locally installed open-source models automatically, lets you disable AI anytime, and falls back seamlessly to deterministic Python/TypeScript rules when offline.
+- **Automatic Deterministic Fallback**: If Ollama is stopped or disconnected, non-AI lead discovery, scoring, deduplication, CRM sync, and CSV/Excel exports keep running seamlessly on deterministic rules without switching to any paid provider.
 - **All 50 US States + 10 Municipal Open-Data Portals**:
-  - **USASpending.gov Public API** (12 construction, architectural, engineering, and specialty trade NAICS codes across all 50 states + DC — no API key required).
-  - **10 Municipal Socrata Building Permit Portals** (Austin TX, NYC DOB, Dallas TX, NYC DOB NOW, Chicago IL, Orlando FL, Seattle WA, Cincinnati OH, New Orleans LA, San Francisco CA — anonymous public access).
+  - **USASpending.gov Public API** (12 construction, architectural, engineering, and specialty trade NAICS codes across all 50 states + DC).
+  - **10 Municipal Socrata Building Permit Portals** (Austin TX, NYC DOB, Dallas TX, NYC DOB NOW, Chicago IL, Orlando FL, Seattle WA, Cincinnati OH, New Orleans LA, San Francisco CA).
   - **Public Company Website Contact Extractor**: Respects `robots.txt` and extracts publicly listed emails, phones, and estimators with honest verification statuses (`Verified`, `Publicly Listed`, `Inferred`, `Unknown`).
-- **Explainable 0–100 Scoring & 4 Quality Tiers**:
-  - `Hot (80–100)`, `Warm (60–79)`, `Potential (40–59)`, `Low Priority (<40)` across 6 transparent factors (Company Relevance 20, Trade/Service Match 20, Active Projects 20, Decision-Maker 15, Contact Reachability 15, Source Credibility 10). Never awards points for missing fields.
-- **16 Cost Bidding Outreach Statuses & SMS Suppression Guard**:
-  - Includes `New`, `Ready for Calling`, `Calling`, `No Answer`, `Not Connected`, `Interested`, `Follow-up`, `SMS Sent`, `Replied`, `STOP / Opted Out`, `Qualified`, `Meeting`, `Project Received`, `Won`, `Lost`, and `Not Interested`. Leads marked `STOP / Opted Out`, `Lost`, or `Not Interested` are automatically blocked from Zoom SMS CSV exports.
+- **Explainable 0–100 Scoring & 16 Cost Bidding Outreach Statuses**:
+  - `Hot (80–100)`, `Warm (60–79)`, `Potential (40–59)`, `Low Priority (<40)` + automatic Zoom SMS suppression for `STOP / Opted Out`, `Lost`, and `Not Interested`.
 
-## Local Development & Verification
+## Windows 11 Quick Start (PowerShell)
 
-```bash
-npm install
-npm run dev          # Starts Express + Vite on http://localhost:3000
-npm run lint         # TypeScript typecheck
-npm run build        # Production Vite bundle
-
-# Node automated unit tests (SQLite, scoring, deduplication, Ollama fallback, security)
-npx tsx --test tests/backend.test.ts
-
-# Python pipeline automated tests
-PYTHONPATH=/app/applet/lead_hunter python3 -m unittest discover -s /app/applet/lead_hunter/tests -t /app/applet/lead_hunter -v
+1. Start Ollama and verify `llama3.2:1b` is installed:
+```powershell
+ollama serve
+ollama list
+# If llama3.2:1b is not listed:
+ollama pull llama3.2:1b
 ```
 
-## Optional Local Ollama Setup
+2. Run the full-stack Ai Leads Hunter web app on Windows:
+```powershell
+copy .env.example .env
+npm install
+npm run dev
+# Open http://localhost:3000
+```
 
-1. Install Ollama from `https://ollama.com` (no API key or subscription).
-2. Pull a local model: `ollama pull qwen2.5:3b`
-3. Open **Local AI Engine -> Settings** in the left sidebar and click **Discover Models**.
+3. Optional Python CLI (`lead_hunter`):
+```powershell
+cd lead_hunter
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+copy .env.example .env
+python -m src.cli test-ollama
+```
+
+## Docker Desktop vs Windows Networking Rule
+
+- **Backend running directly on Windows**: `OLLAMA_BASE_URL=http://localhost:11434`
+- **Backend running inside Docker Desktop container**: `OLLAMA_BASE_URL=http://host.docker.internal:11434` (requires Docker Desktop host access and Ollama listening locally).
+- **Google AI Studio Cloud Preview**: Remote cloud preview containers cannot directly reach your private Windows `localhost:11434`. Run the app locally on your Windows PC to use your local Ollama instance.
+
+## Automated Tests
+
+```powershell
+# Node backend, SQLite, security & Ollama integration tests
+npx tsx --test tests/backend.test.ts
+
+# Python pipeline & Ollama tests
+PYTHONPATH=lead_hunter python -m unittest discover -s lead_hunter/tests -t lead_hunter -v
+```

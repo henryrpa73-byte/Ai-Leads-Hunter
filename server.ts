@@ -18,7 +18,12 @@ import {
 } from './server/connectors/websiteResearch.ts';
 import { LeadDatabase } from './server/db.ts';
 import { DiscoveryJobManager } from './server/jobManager.ts';
-import { analyzeLeadWithLocalAi, getOllamaStatus } from './server/ollama.ts';
+import {
+  analyzeLeadWithLocalAi,
+  assistDuplicateCheckWithLocalAi,
+  getOllamaStatus,
+  testOllamaConnection,
+} from './server/ollama.ts';
 import { assertSafeOllamaUrl, assertSafePublicUrl, createRateLimiter, USER_AGENT } from './server/security.ts';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -152,6 +157,35 @@ async function startServer() {
     res.json({ ...status, settings });
   });
 
+  app.post('/api/ai/ollama/test', networkRateLimiter, async (req, res) => {
+    try {
+      const prev = db.getOllamaSettings();
+      const rawUrl = String(req.body?.baseUrl ?? prev.baseUrl).trim();
+      const safeBase = assertSafeOllamaUrl(rawUrl);
+      const testSettings: OllamaSettings = {
+        enabled: true,
+        baseUrl: safeBase.origin,
+        model: String(req.body?.model ?? prev.model).trim().slice(0, 120) || 'llama3.2:1b',
+        timeoutMs: Math.min(60_000, Math.max(5_000, Number(req.body?.timeoutMs ?? prev.timeoutMs) || 30_000)),
+      };
+      const result = await testOllamaConnection(testSettings, {
+        runPrompt: req.body?.runPrompt !== false,
+        prompt: typeof req.body?.prompt === 'string' ? req.body.prompt.slice(0, 500) : undefined,
+      });
+      return res.status(result.ok ? 200 : 200).json({ ...result, settings: testSettings });
+    } catch (err) {
+      return res.status(400).json({
+        ok: false,
+        provider: 'Ollama',
+        reachable: false,
+        configuredModelInstalled: false,
+        models: [],
+        apiStatus: 'invalid',
+        error: err instanceof Error ? err.message : 'Invalid Ollama test settings',
+      });
+    }
+  });
+
   app.post('/api/ai/settings', mutationRateLimiter, async (req, res) => {
     try {
       const prev = db.getOllamaSettings();
@@ -160,8 +194,8 @@ async function startServer() {
       const nextSettings: OllamaSettings = {
         enabled: Boolean(req.body?.enabled),
         baseUrl: safeBase.origin,
-        model: String(req.body?.model ?? prev.model).trim().slice(0, 120),
-        timeoutMs: Math.min(60_000, Math.max(5_000, Number(req.body?.timeoutMs ?? prev.timeoutMs) || 25_000)),
+        model: String(req.body?.model ?? prev.model).trim().slice(0, 120) || 'llama3.2:1b',
+        timeoutMs: Math.min(60_000, Math.max(5_000, Number(req.body?.timeoutMs ?? prev.timeoutMs) || 30_000)),
       };
       db.setSetting('ollama_settings', nextSettings);
       const status = await getOllamaStatus(nextSettings);
@@ -179,11 +213,13 @@ async function startServer() {
       if (!targetLead || !targetLead.company_name) {
         return res.status(400).json({ error: 'Lead record or leadId is required.' });
       }
+      const websiteText = typeof req.body?.publicWebsiteText === 'string' ? req.body.publicWebsiteText : '';
       const settings = db.getOllamaSettings();
-      const analysis = await analyzeLeadWithLocalAi(targetLead, settings);
+      const analysis = await analyzeLeadWithLocalAi(targetLead, settings, websiteText);
       if (existing) {
         const updated = db.updateLead(existing.id, {
           construction_trade: analysis.construction_trade,
+          company_category: analysis.company_category || existing.company_category,
           project_type: analysis.project_type,
           service_opportunity: analysis.service_opportunity,
           ai_summary: analysis.ai_summary,
@@ -193,6 +229,21 @@ async function startServer() {
       return res.json({ analysis });
     } catch (err) {
       return res.status(500).json({ error: err instanceof Error ? err.message : 'Local AI analysis failed' });
+    }
+  });
+
+  app.post('/api/ai/check-duplicate', networkRateLimiter, async (req, res) => {
+    try {
+      const leadA = req.body?.leadA as Partial<Lead> | undefined;
+      const leadB = req.body?.leadB as Partial<Lead> | undefined;
+      if (!leadA?.company_name || !leadB?.company_name) {
+        return res.status(400).json({ error: 'Two company records (leadA and leadB) are required.' });
+      }
+      const settings = db.getOllamaSettings();
+      const result = await assistDuplicateCheckWithLocalAi(leadA, leadB, settings);
+      return res.json(result);
+    } catch (err) {
+      return res.status(500).json({ error: err instanceof Error ? err.message : 'Duplicate check failed' });
     }
   });
 
