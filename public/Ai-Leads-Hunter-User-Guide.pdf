@@ -1,0 +1,330 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5978 >>
+stream
+q 0.060 0.090 0.160 rg 46.0 660.0 520.0 84.0 re f Q
+q 0.850 0.470 0.020 rg 46.0 660.0 6.0 84.0 re f Q
+BT /F2 8.5 Tf 0.960 0.620 0.040 rg 1 0 0 1 64.0 720.0 Tm (COST BIDDING LLC  |  COMPLETE OPERATION MANUAL) Tj ET
+BT /F2 18.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 64.0 698.0 Tm (Ai Leads Hunter - Step-by-Step User Guide) Tj ET
+BT /F1 9.4 Tf 0.820 0.860 0.920 rg 1 0 0 1 64.0 678.0 Tm (100% Free US Construction Lead Discovery, Local Ollama AI, Zoom SMS & CRM Sync) Tj ET
+BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 639.0 Tm (1. What This Application Does \(Zero Paid APIs\)) Tj ET
+q 0.850 0.470 0.020 RG 1.40 w 46.0 633.0 m 566.0 633.0 l S Q
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 619.0 Tm (Ai Leads Hunter is your 100% free US construction lead intelligence platform built for Cost Bidding LLC) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 606.2 Tm (\(construction estimation, quantity & material takeoffs, architectural 2D/3D drawings, permit sets, CD sets,) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 593.4 Tm (and millwork shop drawings\). Every feature runs using free public government data, a local SQLite) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 580.6 Tm (database, and optional local Ollama AI with zero paid subscriptions or API keys.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 563.8 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 563.8 Tm (Public Data Coverage \(All 50 US States\)) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 551.3 Tm (Combines USASpending.gov construction/architecture awards + 10 municipal building permit portals) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 539.3 Tm (\(Austin, NYC, Dallas, Chicago, Orlando, Seattle, Cincinnati, New Orleans, San Francisco\) + public website) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 527.3 Tm (contact extraction.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 511.3 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 511.3 Tm (Never-Repeat Protection) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 498.8 Tm (Every delivered phone number and email is permanently hashed in SQLite \(data/db/leads_hunter.db\) so) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 486.8 Tm (future daily runs never give you duplicate leads - even after clearing your table.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 470.8 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 470.8 Tm (Zoom Dialer & CRM Sync) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 458.3 Tm (Formats +1 US numbers for Zoom Phone bulk SMS \(auto-skipping STOP/Opted Out contacts\) and exports) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 446.3 Tm (directly to HubSpot, Salesforce, Pipedrive, Zoho, Webhooks, CSV, or Excel \(.xlsx\).) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 430.3 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 430.3 Tm (Local Ollama AI \(Optional, Free\)) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 417.8 Tm (Connects to your Windows Ollama model \(llama3.2:1b\) at http://localhost:11434 to classify trades,) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 405.8 Tm (summarize public scopes, and spot estimating opportunities. If Ollama is offline, deterministic rules keep the) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 393.8 Tm (app running.) Tj ET
+BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 372.8 Tm (2. Quick Start on Your Windows PC \(PowerShell\)) Tj ET
+q 0.850 0.470 0.020 RG 1.40 w 46.0 366.8 m 566.0 366.8 l S Q
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 352.8 Tm (Important: Google AI Studio cloud preview runs on a remote server and cannot reach your Windows PC) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 340.0 Tm (localhost:11434. To connect your local Ollama AI \(llama3.2:1b\) and store SQLite data on your own) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 327.2 Tm (computer, run locally in PowerShell:) Tj ET
+q 0.950 0.960 0.980 rg 46.0 245.4 520.0 65.0 re f Q
+q 0.820 0.850 0.900 RG 0.80 w 46.0 245.4 520.0 65.0 re S Q
+BT /F2 8.4 Tf 0.280 0.330 0.410 rg 1 0 0 1 56.0 296.4 Tm (Step 1: Start Local Ollama & Verify llama3.2:1b \(PowerShell\)) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 280.4 Tm (ollama serve) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 267.4 Tm (ollama list) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 254.4 Tm (# If llama3.2:1b is missing:  ollama pull llama3.2:1b) Tj ET
+q 0.950 0.960 0.980 rg 46.0 155.4 520.0 78.0 re f Q
+q 0.820 0.850 0.900 RG 0.80 w 46.0 155.4 520.0 78.0 re S Q
+BT /F2 8.4 Tf 0.280 0.330 0.410 rg 1 0 0 1 56.0 219.4 Tm (Step 2: Launch Ai Leads Hunter on http://localhost:3000 \(PowerShell\)) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 203.4 Tm (cd C:\\path\\to\\Ai-Leads-Hunter) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 190.4 Tm (copy .env.example .env) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 177.4 Tm (npm install) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 164.4 Tm (npm run dev) Tj ET
+q 1.000 0.970 0.920 rg 46.0 79.9 520.0 63.5 re f Q
+q 0.920 0.720 0.420 RG 0.80 w 46.0 79.9 520.0 63.5 re S Q
+BT /F2 8.9 Tf 0.710 0.330 0.040 rg 1 0 0 1 58.0 129.4 Tm (Docker Desktop Networking Rule) Tj ET
+BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 115.4 Tm (If you run the backend inside a Docker Desktop container instead of Windows PowerShell, set) Tj ET
+BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 102.9 Tm (OLLAMA_BASE_URL=http://host.docker.internal:11434 so the container can reach Ollama running on your) Tj ET
+BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 90.4 Tm (Windows host.) Tj ET
+q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 1 of 5) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5731 >>
+stream
+BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 739.0 Tm (3. Step-by-Step: Finding Fresh Daily Leads \(SMS Scale\)) Tj ET
+q 0.850 0.470 0.020 RG 1.40 w 46.0 733.0 m 566.0 733.0 l S Q
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 719.0 Tm (Use the Discovery Bar at the top of the dashboard whenever you want to pull new general contractors,) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 706.2 Tm (specialty trades, and architecture firms across the USA.) Tj ET
+BT /F2 10.0 Tf 0.120 0.160 0.230 rg 1 0 0 1 46.0 685.4 Tm (A. Configure the Discovery Bar) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 671.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 671.4 Tm (1. Public Data Source) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 658.9 Tm (Keep 'All 50 States \(Awards + 10 Permit Portals\)' for maximum daily volume, or choose 'USASpending.gov') Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 646.9 Tm (or 'City Permits + State Awards' individually.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 630.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 630.9 Tm (2. US State \(50 States + DC\)) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 618.4 Tm (Select 'All 50 States \(USA\)' to hunt nationwide, or pick any single state \(CA, TX, FL, NY, etc.\) to target a) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 606.4 Tm (specific state.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 590.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 590.4 Tm (3. Batch Size) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 577.9 Tm (Choose Standard \(~35 leads\), Medium \(~150 leads\), Bulk SMS \(~500 leads\), or SMS Scale \(1,000+ leads\)) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 565.9 Tm (based on your daily SMS target.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 549.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 549.9 Tm (4. SMS Phone-Ready Only) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 537.4 Tm (Check this when building a Zoom Dialer SMS list; it prioritizes permit portals and records that carry direct) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 525.4 Tm (contractor phone numbers.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 509.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 509.4 Tm (5. Auto-find phones & emails) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 496.9 Tm (Keep checked to automatically visit public contractor websites \(respecting robots.txt\) and extract listed) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 484.9 Tm (emails, phones, and estimators.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 468.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 468.9 Tm (6. Never Repeat Phones) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 456.4 Tm (Keep checked! Displays how many phone numbers are permanently blocked so today's CA/TX run never) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 444.4 Tm (repeats yesterday's contacts.) Tj ET
+BT /F2 10.0 Tf 0.120 0.160 0.230 rg 1 0 0 1 46.0 424.4 Tm (B. Run Instant Hunt vs. Background Discovery Jobs) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 410.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 410.4 Tm (Hunt Projects + Contacts \(Orange Button\)) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 397.9 Tm (Runs an immediate discovery pass, filters out previously seen phones/companies, enriches missing contacts,) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 385.9 Tm (scores leads 0-100, and saves them into SQLite.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 369.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 369.9 Tm (Discovery Jobs Panel \(Large Batch Runs\)) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 357.4 Tm (Click 'Start Background Job' for large SMS batches. You can Pause, Resume, Stop, or Retry jobs while) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 345.4 Tm (tracking live progress.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 329.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 329.4 Tm (Find Missing Contacts) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 316.9 Tm (Click 'Find Missing Contacts' to look up public websites, emails, and phones for leads that do not have direct) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 304.9 Tm (contact info yet.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 288.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 288.9 Tm (Clear vs. Reset Seen History) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 276.4 Tm ('Clear' empties the active table while keeping blocked phone hashes safe so future leads stay fresh. Click) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 264.4 Tm ('Reset Seen History' only if you want old numbers eligible again.) Tj ET
+q 0.930 0.970 0.950 rg 46.0 197.4 520.0 51.0 re f Q
+q 0.650 0.840 0.750 RG 0.80 w 46.0 197.4 520.0 51.0 re S Q
+BT /F2 8.9 Tf 0.040 0.460 0.310 rg 1 0 0 1 58.0 234.4 Tm (Daily Quota Tracker) Tj ET
+BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 220.4 Tm (The Daily Quota bar tracks how many leads and contacts you pulled today and automatically advances) Tj ET
+BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 207.9 Tm (discovery pages so repeated clicks pull new unseen contractors.) Tj ET
+q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 2 of 5) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4969 >>
+stream
+BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 739.0 Tm (4. Qualifying Leads, 0-100 Scoring & Local Ollama AI) Tj ET
+q 0.850 0.470 0.020 RG 1.40 w 46.0 733.0 m 566.0 733.0 l S Q
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 719.0 Tm (Use the left sidebar views, filters, and automated scoring engine to prioritize contractors actively bidding or) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 706.2 Tm (pulling building permits.) Tj ET
+BT /F2 10.0 Tf 0.120 0.160 0.230 rg 1 0 0 1 46.0 685.4 Tm (A. Sidebar Navigation Tabs) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 671.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 671.4 Tm (Lead Pipeline) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 658.9 Tm (Searchable table of all stored companies with pagination \(25 / 50 / 100 rows per page\).) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 642.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 642.9 Tm (Hot & Warm) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 630.4 Tm (High-intent queue showing leads scored 60-100 ready for immediate Zoom SMS outreach or estimator) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 618.4 Tm (calling.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 602.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 602.4 Tm (Duplicates) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 589.9 Tm (Review potential duplicate companies matched by normalized name, phone, or domain and mark them Merged) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 577.9 Tm (or Keep Separate.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 561.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 561.9 Tm (Daily Report) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 549.4 Tm (Shows lead breakdown by tier, construction trade, state, service opportunity, verified contacts, and quick) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 537.4 Tm (CSV / Excel exports.) Tj ET
+BT /F2 10.0 Tf 0.120 0.160 0.230 rg 1 0 0 1 46.0 517.4 Tm (B. 0-100 Automated Scoring Engine) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 503.4 Tm (Each lead is scored 0-100 across 6 transparent evidence factors \(missing fields earn 0 points\): Live) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 490.6 Tm (Construction Project \(25\), Contact Completeness \(20\), Website Verification \(15\), Service Alignment for) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 477.8 Tm (Cost Bidding \(15\), Recent Activity/Permit Date \(15\), and Location Match \(10\).) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 461.0 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 461.0 Tm (Priority Tiers) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 448.5 Tm (Hot \(80-100\) | Warm \(60-79\) | Potential \(40-59\) | Low Priority \(<40\). Customize weights anytime and) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 436.5 Tm (click 'Apply & Rescore'.) Tj ET
+BT /F2 10.0 Tf 0.120 0.160 0.230 rg 1 0 0 1 46.0 416.5 Tm (C. Lead Detail Drawer & One-Click Ollama Analysis) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 402.5 Tm (Click any company row to open the right-hand Lead Detail Drawer:) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 385.7 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 385.7 Tm (Verify Evidence URLs) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 373.2 Tm (Click the original USASpending, Building Permit, or Company Website links to verify the public project) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 361.2 Tm (before calling or texting.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 345.2 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 345.2 Tm (Analyze with Local Ollama AI) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 332.7 Tm (Click 'Analyze with Local Ollama AI'. When Ollama \(llama3.2:1b\) is running locally, it classifies trade,) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 320.7 Tm (company category, project type, estimating/takeoff opportunities, and writes a 2-sentence factual summary) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 308.7 Tm (without inventing contacts.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 292.7 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 292.7 Tm (Update Outreach Status) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 280.2 Tm (Track outreach using 16 statuses \(New, Ready for Calling, Zoom SMS Sent, Replied YES, Proposal Sent,) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 268.2 Tm (Won, STOP / Opted Out, etc.\) and save estimator notes.) Tj ET
+q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 3 of 5) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 4476 >>
+stream
+BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 739.0 Tm (5. Zoom Dialer Bulk SMS, CRM Sync & File Exports) Tj ET
+q 0.850 0.470 0.020 RG 1.40 w 46.0 733.0 m 566.0 733.0 l S Q
+BT /F2 10.0 Tf 0.120 0.160 0.230 rg 1 0 0 1 46.0 715.0 Tm (A. Sending Bulk SMS via Zoom Dialer) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 701.0 Tm (The Zoom Dialer SMS Outreach strip prepares +1 US phone CSV files tailored to your winter architecture,) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 688.2 Tm (2D/3D drawings, permit set, CD set, and estimating offer:) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 671.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 671.4 Tm (Step 1 - Edit SMS Template) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 658.9 Tm (Review or customize the SMS text box \(default includes floor plans, site plans, elevations, permit sets, CD) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 646.9 Tm (sets, 3D renderings, and Reply YES / Reply STOP\).) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 630.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 630.9 Tm (Step 2 - Copy SMS) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 618.4 Tm (Click 'Copy SMS' to copy the exact message to your clipboard.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 602.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 602.4 Tm (Step 3 - Export Zoom SMS CSV) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 589.9 Tm (Click 'Zoom SMS CSV'. It automatically formats numbers to +1XXXXXXXXXX, removes blanks/invalid) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 577.9 Tm (phones, and excludes any lead marked STOP / Opted Out, Not Interested, or Lost.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 561.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 561.9 Tm (Step 4 - Upload to Zoom Dialer) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 549.4 Tm (Import the CSV into Zoom Phone / Zoom Dialer, paste your message, and mark texted leads as 'Zoom SMS) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 537.4 Tm (Sent' \(or 'STOP / Opted Out' on opt-outs\).) Tj ET
+BT /F2 10.0 Tf 0.120 0.160 0.230 rg 1 0 0 1 46.0 517.4 Tm (B. Sync to CRM \(HubSpot, Salesforce, Pipedrive, Zoho, Webhook\)) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 503.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 503.4 Tm (Step 1 - Select Leads) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 490.9 Tm (Check individual leads \(or click 'Select All Warm/Hot'\), then click 'Sync to CRM' in the top bar.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 474.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 474.9 Tm (Step 2 - Export or Push) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 462.4 Tm (Download a CRM-ready CSV or JSON file with zero API keys, OR push directly via server-side) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 450.4 Tm (API/Webhook tokens configured in your local .env file.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 434.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 434.4 Tm (Auto-Status Option) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 421.9 Tm (Keep 'Mark synced leads as Ready for Calling' checked so your team knows which leads are queued.) Tj ET
+BT /F2 10.0 Tf 0.120 0.160 0.230 rg 1 0 0 1 46.0 401.9 Tm (C. Import & Export Spreadsheets) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 387.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 387.9 Tm (Import CSV / Excel) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 375.4 Tm (Click 'Import CSV / Excel' \(.csv, .xlsx, .xlsm\) to load existing contractor sheets. Rows are automatically) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 363.4 Tm (normalized, scored, and deduplicated.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 347.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 347.4 Tm (Export CSV / Excel \(.xlsx\)) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 334.9 Tm (Export your filtered table anytime for Excel review or estimator assignment.) Tj ET
+q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 4 of 5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 5466 >>
+stream
+BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 739.0 Tm (6. Managing Local Ollama AI Settings & Models) Tj ET
+q 0.850 0.470 0.020 RG 1.40 w 46.0 733.0 m 566.0 733.0 l S Q
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 719.0 Tm (Click 'Settings' inside the Local AI Engine card on the bottom-left sidebar to manage local AI without editing) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 706.2 Tm (code:) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 689.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 689.4 Tm (Connection & Model Check) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 676.9 Tm (Shows Provider \(Ollama\), Connection Status \(Connected / Disconnected\), API HTTP status, Configured) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 664.9 Tm (Model \(default: llama3.2:1b\), and whether the model is installed.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 648.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 648.9 Tm (Test Connection) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 636.4 Tm (Click 'Test Connection' to inspect /api/tags, send a live test prompt to llama3.2:1b, and view response) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 624.4 Tm (latency in ms.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 608.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 608.4 Tm (Switch Models Without Code Edits) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 595.9 Tm (Run 'ollama pull qwen2.5:3b' in PowerShell, click Refresh in AI Settings, pick or type the model name in) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 583.9 Tm ('Local Model Name', click 'Save AI Settings', and test.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 567.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 567.9 Tm (Start / Stop Ollama on Windows) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 555.4 Tm (Start via Windows Start Menu or 'ollama serve'. Stop anytime via System Tray -> Quit Ollama \(non-AI) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 543.4 Tm (discovery and CRM sync continue working\).) Tj ET
+q 0.950 0.960 0.980 rg 46.0 436.4 520.0 91.0 re f Q
+q 0.820 0.850 0.900 RG 0.80 w 46.0 436.4 520.0 91.0 re S Q
+BT /F2 8.4 Tf 0.280 0.330 0.410 rg 1 0 0 1 56.0 513.4 Tm (Optional Python CLI Commands \(PowerShell inside /lead_hunter\)) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 497.4 Tm (cd C:\\path\\to\\Ai-Leads-Hunter\\lead_hunter) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 484.4 Tm ($env:PYTHONPATH = "$PWD") Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 471.4 Tm (python -m src.cli test-ollama          # Verify local Ollama + llama3.2:1b) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 458.4 Tm (python -m src.cli analyze-leads --limit 25) Tj ET
+BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 445.4 Tm (python -m src.cli discover --state TX --limit 50) Tj ET
+BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 419.4 Tm (7. Quick Troubleshooting Reference) Tj ET
+q 0.850 0.470 0.020 RG 1.40 w 46.0 413.4 m 566.0 413.4 l S Q
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 399.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 399.4 Tm (Ollama shows Disconnected in Cloud Preview) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 386.9 Tm (Expected when viewing the remote Google AI Studio preview. Run 'npm run dev' locally on your Windows PC) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 374.9 Tm (so the backend connects directly to localhost:11434.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 358.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 358.9 Tm (Connection Refused on Windows PC) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 346.4 Tm (Run 'ollama serve' \(or launch the Ollama Windows app\) and check http://localhost:11434/api/tags in) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 334.4 Tm (PowerShell or your browser.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 318.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 318.4 Tm (Model Not Installed Error) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 305.9 Tm (Run 'ollama list' to see exact installed model tags, then run 'ollama pull llama3.2:1b'.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 289.9 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 289.9 Tm (Few Fresh Leads in One State) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 277.4 Tm (Check the blocked count next to 'Never Repeat Phones' - you may have already collected the top pages for) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 265.4 Tm (that state. Switch to 'All 50 States \(USA\)' or pick Bulk/SMS Scale.) Tj ET
+BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 249.4 Tm (*) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 249.4 Tm (Run Automated Tests Locally) Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 236.9 Tm (Run 'npx tsx --test tests/backend.test.ts' in the root folder and 'python -m unittest discover -s tests -v') Tj ET
+BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 224.9 Tm (inside lead_hunter.) Tj ET
+q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 5 of 5) Tj ET
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000347 00000 n 
+0000000442 00000 n 
+0000000588 00000 n 
+0000006617 00000 n 
+0000006763 00000 n 
+0000012545 00000 n 
+0000012693 00000 n 
+0000017714 00000 n 
+0000017862 00000 n 
+0000022390 00000 n 
+0000022538 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+28056
+%%EOF

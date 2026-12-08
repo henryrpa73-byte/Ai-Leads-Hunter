@@ -43,6 +43,11 @@ async function startServer() {
     res.json({ ok: true, database: 'sqlite', ai: 'optional-local-ollama' });
   });
 
+  app.get('/api/guide/pdf', (_req, res) => {
+    const pdfPath = path.resolve(__dirname, 'public', 'Ai-Leads-Hunter-User-Guide.pdf');
+    res.download(pdfPath, 'Ai-Leads-Hunter-User-Guide.pdf');
+  });
+
   // ---------- Persistent SQLite Lead & Dashboard Endpoints ----------
   app.get('/api/leads', (_req, res) => {
     const leads = db.getLeads();

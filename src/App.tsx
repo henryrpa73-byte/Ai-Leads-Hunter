@@ -1,5 +1,6 @@
 import {
   BarChart3,
+  BookOpen,
   Bot,
   Building2,
   Check,
@@ -1266,6 +1267,17 @@ export default function App() {
               </span>
               <span className="text-[11px] text-slate-500 shrink-0">Settings</span>
             </button>
+            <a
+              href="/api/guide/pdf"
+              download="Ai-Leads-Hunter-User-Guide.pdf"
+              className="w-full flex items-center justify-between px-2.5 py-2 text-xs font-medium text-slate-800 bg-amber-50 hover:bg-amber-100 border border-amber-200 rounded-md transition-colors"
+            >
+              <span className="inline-flex items-center gap-1.5 truncate">
+                <BookOpen className="w-3.5 h-3.5 text-amber-700 shrink-0" />
+                <span className="truncate">User Guide</span>
+              </span>
+              <span className="text-[11px] font-semibold text-amber-800 shrink-0">PDF</span>
+            </a>
           </div>
         </div>
 
@@ -1307,6 +1319,14 @@ export default function App() {
               <Bot className="w-3.5 h-3.5" />
               AI Settings
             </button>
+            <a
+              href="/api/guide/pdf"
+              download="Ai-Leads-Hunter-User-Guide.pdf"
+              className="md:hidden inline-flex items-center gap-1.5 px-2.5 py-2 text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 rounded-md hover:bg-amber-100"
+            >
+              <BookOpen className="w-3.5 h-3.5" />
+              Guide PDF
+            </a>
             <input
               ref={fileInputRef}
               type="file"
