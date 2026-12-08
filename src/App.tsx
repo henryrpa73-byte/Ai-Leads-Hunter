@@ -1158,7 +1158,7 @@ export default function App() {
         <div className="space-y-6">
           <div className="px-2 pt-1">
             <div className="text-base font-bold tracking-tight text-slate-900 whitespace-nowrap">
-              Ai Leads Hunter
+              Leads Hunter Ai CB
             </div>
             <div className="text-xs text-slate-500 mt-0.5">
               Cost Bidding LLC · Construction Intel
@@ -1269,7 +1269,7 @@ export default function App() {
             </button>
             <a
               href="/api/guide/pdf"
-              download="Ai-Leads-Hunter-User-Guide.pdf"
+              download="Leads-Hunter-Ai-CB-User-Guide.pdf"
               className="w-full flex items-center justify-between px-2.5 py-2 text-xs font-medium text-slate-800 bg-amber-50 hover:bg-amber-100 border border-amber-200 rounded-md transition-colors"
             >
               <span className="inline-flex items-center gap-1.5 truncate">
@@ -1293,10 +1293,10 @@ export default function App() {
         <header className="bg-white border-b border-slate-200 px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-4 min-w-0">
             <span className="md:hidden text-base font-bold text-slate-900 whitespace-nowrap shrink-0">
-              Ai Leads Hunter
+              Leads Hunter Ai CB
             </span>
             <div className="hidden md:flex items-center gap-2 text-sm text-slate-500 whitespace-nowrap">
-              <span className="font-semibold text-slate-900">Ai Leads Hunter</span>
+              <span className="font-semibold text-slate-900">Leads Hunter Ai CB</span>
               <span aria-hidden="true">/</span>
               <span>
                 {activeTab === 'pipeline'
@@ -1321,7 +1321,7 @@ export default function App() {
             </button>
             <a
               href="/api/guide/pdf"
-              download="Ai-Leads-Hunter-User-Guide.pdf"
+              download="Leads-Hunter-Ai-CB-User-Guide.pdf"
               className="md:hidden inline-flex items-center gap-1.5 px-2.5 py-2 text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 rounded-md hover:bg-amber-100"
             >
               <BookOpen className="w-3.5 h-3.5" />

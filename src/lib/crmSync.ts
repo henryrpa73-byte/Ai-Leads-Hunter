@@ -132,7 +132,7 @@ export function mapLeadsToCrmRecords(leads: Lead[], platform: CrmPlatform): Arra
           City: lead.city,
           State: lead.state,
           PostalCode: lead.zip_code,
-          LeadSource: lead.source_name || 'Ai Leads Hunter',
+          LeadSource: lead.source_name || 'Leads Hunter Ai CB',
           Rating: lead.lead_tier === 'Hot' ? 'Hot' : lead.lead_tier === 'Warm' ? 'Warm' : 'Cold',
           Status: 'Open - Not Contacted',
           Description: note,
@@ -150,7 +150,7 @@ export function mapLeadsToCrmRecords(leads: Lead[], platform: CrmPlatform): Arra
           zip_code: lead.zip_code,
           lead_title: `${lead.company_name} — ${lead.service_opportunity || 'Design & Estimation'}`,
           lead_value_usd: valueUsd ?? 0,
-          source: lead.source_name || 'Ai Leads Hunter',
+          source: lead.source_name || 'Leads Hunter Ai CB',
           note,
         };
 
@@ -166,7 +166,7 @@ export function mapLeadsToCrmRecords(leads: Lead[], platform: CrmPlatform): Arra
           City: lead.city,
           State: lead.state,
           Zip_Code: lead.zip_code,
-          Lead_Source: lead.source_name || 'Ai Leads Hunter',
+          Lead_Source: lead.source_name || 'Leads Hunter Ai CB',
           Lead_Status: lead.lead_tier === 'Hot' ? 'Hot Lead' : lead.lead_tier === 'Warm' ? 'Pre-Qualified' : 'Not Contacted',
           Rating: lead.lead_tier === 'Hot' || lead.lead_tier === 'Warm' ? 'Active' : 'Acquired',
           Description: note,
@@ -222,7 +222,7 @@ export function leadsToCrmJson(leads: Lead[], platform: CrmPlatform): string {
   const records = mapLeadsToCrmRecords(leads, platform);
   return JSON.stringify(
     {
-      source: 'Ai Leads Hunter',
+      source: 'Leads Hunter Ai CB',
       platform,
       exported_at: new Date().toISOString(),
       count: records.length,

@@ -19,16 +19,16 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 5978 >>
+<< /Length 5990 >>
 stream
 q 0.060 0.090 0.160 rg 46.0 660.0 520.0 84.0 re f Q
 q 0.850 0.470 0.020 rg 46.0 660.0 6.0 84.0 re f Q
 BT /F2 8.5 Tf 0.960 0.620 0.040 rg 1 0 0 1 64.0 720.0 Tm (COST BIDDING LLC  |  COMPLETE OPERATION MANUAL) Tj ET
-BT /F2 18.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 64.0 698.0 Tm (Ai Leads Hunter - Step-by-Step User Guide) Tj ET
+BT /F2 18.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 64.0 698.0 Tm (Leads Hunter Ai CB - Step-by-Step User Guide) Tj ET
 BT /F1 9.4 Tf 0.820 0.860 0.920 rg 1 0 0 1 64.0 678.0 Tm (100% Free US Construction Lead Discovery, Local Ollama AI, Zoom SMS & CRM Sync) Tj ET
 BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 639.0 Tm (1. What This Application Does \(Zero Paid APIs\)) Tj ET
 q 0.850 0.470 0.020 RG 1.40 w 46.0 633.0 m 566.0 633.0 l S Q
-BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 619.0 Tm (Ai Leads Hunter is your 100% free US construction lead intelligence platform built for Cost Bidding LLC) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 619.0 Tm (Leads Hunter Ai CB is your 100% free US construction lead intelligence platform built for Cost Bidding LLC) Tj ET
 BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 606.2 Tm (\(construction estimation, quantity & material takeoffs, architectural 2D/3D drawings, permit sets, CD sets,) Tj ET
 BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 593.4 Tm (and millwork shop drawings\). Every feature runs using free public government data, a local SQLite) Tj ET
 BT /F1 9.2 Tf 0.200 0.250 0.330 rg 1 0 0 1 46.0 580.6 Tm (database, and optional local Ollama AI with zero paid subscriptions or API keys.) Tj ET
@@ -63,7 +63,7 @@ BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 267.4 Tm (ollama list) Tj ET
 BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 254.4 Tm (# If llama3.2:1b is missing:  ollama pull llama3.2:1b) Tj ET
 q 0.950 0.960 0.980 rg 46.0 155.4 520.0 78.0 re f Q
 q 0.820 0.850 0.900 RG 0.80 w 46.0 155.4 520.0 78.0 re S Q
-BT /F2 8.4 Tf 0.280 0.330 0.410 rg 1 0 0 1 56.0 219.4 Tm (Step 2: Launch Ai Leads Hunter on http://localhost:3000 \(PowerShell\)) Tj ET
+BT /F2 8.4 Tf 0.280 0.330 0.410 rg 1 0 0 1 56.0 219.4 Tm (Step 2: Launch Leads Hunter Ai CB on http://localhost:3000 \(PowerShell\)) Tj ET
 BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 203.4 Tm (cd C:\\path\\to\\Ai-Leads-Hunter) Tj ET
 BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 190.4 Tm (copy .env.example .env) Tj ET
 BT /F3 8.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 56.0 177.4 Tm (npm install) Tj ET
@@ -75,7 +75,7 @@ BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 115.4 Tm (If you run the backend
 BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 102.9 Tm (OLLAMA_BASE_URL=http://host.docker.internal:11434 so the container can reach Ollama running on your) Tj ET
 BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 90.4 Tm (Windows host.) Tj ET
 q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
-BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Leads Hunter Ai CB | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
 BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 1 of 5) Tj ET
 endstream
 endobj
@@ -83,7 +83,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
 endobj
 9 0 obj
-<< /Length 5731 >>
+<< /Length 5734 >>
 stream
 BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 739.0 Tm (3. Step-by-Step: Finding Fresh Daily Leads \(SMS Scale\)) Tj ET
 q 0.850 0.470 0.020 RG 1.40 w 46.0 733.0 m 566.0 733.0 l S Q
@@ -137,7 +137,7 @@ BT /F2 8.9 Tf 0.040 0.460 0.310 rg 1 0 0 1 58.0 234.4 Tm (Daily Quota Tracker) T
 BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 220.4 Tm (The Daily Quota bar tracks how many leads and contacts you pulled today and automatically advances) Tj ET
 BT /F1 8.8 Tf 0.180 0.220 0.280 rg 1 0 0 1 58.0 207.9 Tm (discovery pages so repeated clicks pull new unseen contractors.) Tj ET
 q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
-BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Leads Hunter Ai CB | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
 BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 2 of 5) Tj ET
 endstream
 endobj
@@ -145,7 +145,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
 endobj
 11 0 obj
-<< /Length 4969 >>
+<< /Length 4972 >>
 stream
 BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 739.0 Tm (4. Qualifying Leads, 0-100 Scoring & Local Ollama AI) Tj ET
 q 0.850 0.470 0.020 RG 1.40 w 46.0 733.0 m 566.0 733.0 l S Q
@@ -191,7 +191,7 @@ BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 292.7 Tm (Update Outreach Status
 BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 280.2 Tm (Track outreach using 16 statuses \(New, Ready for Calling, Zoom SMS Sent, Replied YES, Proposal Sent,) Tj ET
 BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 268.2 Tm (Won, STOP / Opted Out, etc.\) and save estimator notes.) Tj ET
 q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
-BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Leads Hunter Ai CB | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
 BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 3 of 5) Tj ET
 endstream
 endobj
@@ -199,7 +199,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
 endobj
 13 0 obj
-<< /Length 4476 >>
+<< /Length 4479 >>
 stream
 BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 739.0 Tm (5. Zoom Dialer Bulk SMS, CRM Sync & File Exports) Tj ET
 q 0.850 0.470 0.020 RG 1.40 w 46.0 733.0 m 566.0 733.0 l S Q
@@ -241,7 +241,7 @@ BT /F2 9.2 Tf 0.850 0.470 0.020 rg 1 0 0 1 52.0 347.4 Tm (*) Tj ET
 BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 347.4 Tm (Export CSV / Excel \(.xlsx\)) Tj ET
 BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 334.9 Tm (Export your filtered table anytime for Excel review or estimator assignment.) Tj ET
 q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
-BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Leads Hunter Ai CB | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
 BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 4 of 5) Tj ET
 endstream
 endobj
@@ -249,7 +249,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
 endobj
 15 0 obj
-<< /Length 5466 >>
+<< /Length 5469 >>
 stream
 BT /F2 12.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 46.0 739.0 Tm (6. Managing Local Ollama AI Settings & Models) Tj ET
 q 0.850 0.470 0.020 RG 1.40 w 46.0 733.0 m 566.0 733.0 l S Q
@@ -301,7 +301,7 @@ BT /F2 9.2 Tf 0.060 0.090 0.160 rg 1 0 0 1 62.0 249.4 Tm (Run Automated Tests Lo
 BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 236.9 Tm (Run 'npx tsx --test tests/backend.test.ts' in the root folder and 'python -m unittest discover -s tests -v') Tj ET
 BT /F1 8.9 Tf 0.220 0.270 0.350 rg 1 0 0 1 62.0 224.9 Tm (inside lead_hunter.) Tj ET
 q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q
-BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
+BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Leads Hunter Ai CB | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET
 BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page 5 of 5) Tj ET
 endstream
 endobj
@@ -315,16 +315,16 @@ xref
 0000000347 00000 n 
 0000000442 00000 n 
 0000000588 00000 n 
-0000006617 00000 n 
-0000006763 00000 n 
-0000012545 00000 n 
-0000012693 00000 n 
-0000017714 00000 n 
-0000017862 00000 n 
-0000022390 00000 n 
-0000022538 00000 n 
+0000006629 00000 n 
+0000006775 00000 n 
+0000012560 00000 n 
+0000012708 00000 n 
+0000017732 00000 n 
+0000017880 00000 n 
+0000022411 00000 n 
+0000022559 00000 n 
 trailer
 << /Size 16 /Root 1 0 R >>
 startxref
-28056
+28080
 %%EOF

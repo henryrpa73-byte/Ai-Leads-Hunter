@@ -1,4 +1,4 @@
-# Ai Leads Hunter — Cost Bidding LLC Construction Lead Intelligence Platform
+# Leads Hunter Ai CB — Cost Bidding LLC Construction Lead Intelligence Platform
 
 100% free, open-source US construction lead discovery, qualification, deduplication, and outreach pipeline built for **Cost Bidding LLC** (construction estimating, quantity takeoffs, material takeoffs, residential/commercial/industrial estimating, architectural estimating support, and bid preparation).
 
@@ -24,7 +24,7 @@ ollama list
 ollama pull llama3.2:1b
 ```
 
-2. Run the full-stack Ai Leads Hunter web app on Windows:
+2. Run the full-stack Leads Hunter Ai CB web app on Windows:
 ```powershell
 copy .env.example .env
 npm install

@@ -1,4 +1,4 @@
-"""Generate /public/Ai-Leads-Hunter-User-Guide.pdf directly as a standards-compliant PDF 1.4 document.
+"""Generate /public/Leads-Hunter-Ai-CB-User-Guide.pdf directly as a standards-compliant PDF 1.4 document.
 
 Uses PDF Standard 14 fonts (Helvetica, Helvetica-Bold, Courier) with exact
 byte-offset xref tables, generous wrapping margins, and zero external dependencies.
@@ -9,7 +9,7 @@ from __future__ import annotations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT_PDF = ROOT / "public" / "Ai-Leads-Hunter-User-Guide.pdf"
+OUT_PDF = ROOT / "public" / "Leads-Hunter-Ai-CB-User-Guide.pdf"
 
 
 def est_text_width(text: str, size: float, bold: bool = False) -> float:
@@ -205,7 +205,7 @@ class PurePdfBuilder:
         for idx, cmds in enumerate(self.pages, start=1):
             page_cmds = list(cmds)
             page_cmds.append("q 0.82 0.85 0.90 RG 0.6 w 46 40 m 566 40 l S Q")
-            page_cmds.append("BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Ai Leads Hunter | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET")
+            page_cmds.append("BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 46 26 Tm (Leads Hunter Ai CB | Cost Bidding LLC - 100% Free US Construction Lead Platform) Tj ET")
             page_cmds.append(f"BT /F1 8.0 Tf 0.42 0.46 0.53 rg 1 0 0 1 516 26 Tm (Page {idx} of {total_pages}) Tj ET")
             stream = ("\n".join(page_cmds) + "\n").encode("latin-1", errors="replace")
             page_obj_id = 6 + (idx - 1) * 2
@@ -247,14 +247,14 @@ def build_guide() -> None:
 
     # PAGE 1: OVERVIEW & WINDOWS QUICK START
     pdf.cover_banner(
-        "Ai Leads Hunter - Step-by-Step User Guide",
+        "Leads Hunter Ai CB - Step-by-Step User Guide",
         "100% Free US Construction Lead Discovery, Local Ollama AI, Zoom SMS & CRM Sync",
         "COST BIDDING LLC  |  COMPLETE OPERATION MANUAL",
     )
 
     pdf.section("1.", "What This Application Does (Zero Paid APIs)")
     pdf.paragraph(
-        "Ai Leads Hunter is your 100% free US construction lead intelligence platform built for Cost Bidding LLC "
+        "Leads Hunter Ai CB is your 100% free US construction lead intelligence platform built for Cost Bidding LLC "
         "(construction estimation, quantity & material takeoffs, architectural 2D/3D drawings, permit sets, CD sets, "
         "and millwork shop drawings). Every feature runs using free public government data, a local SQLite database, "
         "and optional local Ollama AI with zero paid subscriptions or API keys."
@@ -278,7 +278,7 @@ def build_guide() -> None:
         ],
     )
     pdf.code_box(
-        "Step 2: Launch Ai Leads Hunter on http://localhost:3000 (PowerShell)",
+        "Step 2: Launch Leads Hunter Ai CB on http://localhost:3000 (PowerShell)",
         [
             "cd C:\\path\\to\\Ai-Leads-Hunter",
             "copy .env.example .env",

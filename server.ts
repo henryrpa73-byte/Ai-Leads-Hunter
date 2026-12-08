@@ -44,8 +44,8 @@ async function startServer() {
   });
 
   app.get('/api/guide/pdf', (_req, res) => {
-    const pdfPath = path.resolve(__dirname, 'public', 'Ai-Leads-Hunter-User-Guide.pdf');
-    res.download(pdfPath, 'Ai-Leads-Hunter-User-Guide.pdf');
+    const pdfPath = path.resolve(__dirname, 'public', 'Leads-Hunter-Ai-CB-User-Guide.pdf');
+    res.download(pdfPath, 'Leads-Hunter-Ai-CB-User-Guide.pdf');
   });
 
   // ---------- Persistent SQLite Lead & Dashboard Endpoints ----------
@@ -726,7 +726,7 @@ async function startServer() {
             'User-Agent': USER_AGENT,
           },
           body: JSON.stringify({
-            source: 'Ai Leads Hunter',
+            source: 'Leads Hunter Ai CB',
             platform: 'webhook',
             synced_at: new Date().toISOString(),
             count: records.length,
@@ -928,7 +928,7 @@ async function startServer() {
 
   const PORT = 3000;
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Ai Leads Hunter running on http://0.0.0.0:${PORT}`);
+    console.log(`Leads Hunter Ai CB running on http://0.0.0.0:${PORT}`);
   });
 }
 

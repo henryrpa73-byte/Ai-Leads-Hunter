@@ -1346,7 +1346,7 @@ export async function parseExcelToLeads(buffer: ArrayBuffer, sourceLabel = 'Uplo
 export async function leadsToExcelBuffer(leads: Lead[]): Promise<ArrayBuffer> {
   const ExcelJS = (await import('exceljs')).default;
   const workbook = new ExcelJS.Workbook();
-  workbook.creator = 'Ai Leads Hunter';
+  workbook.creator = 'Leads Hunter Ai CB';
   workbook.created = new Date();
 
   const sheet = workbook.addWorksheet('Qualified Leads', {
