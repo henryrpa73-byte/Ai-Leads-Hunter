@@ -32,7 +32,7 @@ export async function discoverMunicipalPermits(
   errors: string[];
   portalStats: Record<string, { fetched: number; errors: number }>;
 }> {
-  const cap = Math.max(1, Math.min(350, limitPerPortal));
+  const cap = Math.max(1, Math.min(500, limitPerPortal));
   const offset = Math.max(0, (Math.max(1, page) - 1) * cap);
   const portalsUsed: string[] = [];
   const errors: string[] = [];
@@ -61,7 +61,7 @@ export async function discoverMunicipalPermits(
     tasks.push(
       runPortal('Austin TX', async () => {
         const whereClause = smsPhonePriority
-          ? "contractor_company_name IS NOT NULL AND contractor_phone IS NOT NULL AND permittype='BP'"
+          ? 'contractor_company_name IS NOT NULL AND contractor_phone IS NOT NULL'
           : 'contractor_company_name IS NOT NULL';
         const url = `https://data.austintexas.gov/resource/3syk-w9eu.json?$where=${encodeURIComponent(
           whereClause,
@@ -129,7 +129,7 @@ export async function discoverMunicipalPermits(
         const whereClause = 'permittee_s_business_name IS NOT NULL AND permittee_s_phone__ IS NOT NULL';
         const url = `https://data.cityofnewyork.us/resource/ipu4-2q9a.json?$where=${encodeURIComponent(
           whereClause,
-        )}&$order=${encodeURIComponent('issuance_date DESC')}&$limit=${cap}&$offset=${offset}`;
+        )}&$order=${encodeURIComponent(':id DESC')}&$limit=${cap}&$offset=${offset}`;
         const rows = (await fetchJsonPublic(url, { timeoutMs: 12000 })) as Array<Record<string, unknown>>;
         const out: Lead[] = [];
         for (const row of rows) {
@@ -191,9 +191,12 @@ export async function discoverMunicipalPermits(
   if (!stateFilter || stateFilter === 'TX') {
     tasks.push(
       runPortal('Dallas TX', async () => {
+        const whereClause = smsPhonePriority
+          ? "contractor IS NOT NULL AND contractor like '%) %-%'"
+          : 'contractor IS NOT NULL';
         const url = `https://www.dallasopendata.com/resource/e7gq-4sah.json?$where=${encodeURIComponent(
-          'contractor IS NOT NULL',
-        )}&$order=${encodeURIComponent('issued_date DESC')}&$limit=${cap}&$offset=${offset}`;
+          whereClause,
+        )}&$order=${encodeURIComponent(':id DESC')}&$limit=${cap}&$offset=${offset}`;
         const rows = (await fetchJsonPublic(url, { timeoutMs: 12000 })) as Array<Record<string, unknown>>;
         const out: Lead[] = [];
         for (const row of rows) {

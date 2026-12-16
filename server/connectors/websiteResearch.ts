@@ -54,9 +54,14 @@ function buildDomainCandidates(companyName: string): string[] {
   const tokens = extractTokens(companyName);
   if (tokens.length === 0) return [];
   const joined = tokens.join('');
+  const hyphenated = tokens.join('-');
   const candidates = new Set<string>();
   if (joined.length >= 4) {
     candidates.add(`https://www.${joined}.com`);
+    candidates.add(`https://${joined}.com`);
+  }
+  if (tokens.length >= 2 && hyphenated.length >= 6) {
+    candidates.add(`https://www.${hyphenated}.com`);
   }
   const core = tokens.filter(
     (t) =>
@@ -65,7 +70,7 @@ function buildDomainCandidates(companyName: string): string[] {
   if (core.length >= 1 && core.join('').length >= 5 && core.join('') !== joined) {
     candidates.add(`https://www.${core.join('')}.com`);
   }
-  return Array.from(candidates).slice(0, 2);
+  return Array.from(candidates).slice(0, 4);
 }
 
 function pageMatchesCompany(companyName: string, html: string): boolean {
@@ -297,26 +302,28 @@ export async function resolvePublicWebsiteAndContacts(companyName: string, city:
     // Continue
   }
 
-  // 3) Verified official domain candidate check
+  // 3) Verified official domain candidate check (in parallel for speed)
   if (!foundWebsite) {
     const candidates = buildDomainCandidates(companyName);
-    for (const cand of candidates) {
-      try {
-        const resp = await safeFetchPublic(cand, {
-          timeoutMs: 5000,
-          maxBytes: 512 * 1024,
-          maxRedirects: 3,
-          headers: { Accept: 'text/html' },
-        });
-        if (!resp.ok) continue;
-        if (pageMatchesCompany(companyName, resp.text)) {
-          foundWebsite = new URL(resp.finalUrl).origin;
-          break;
+    const checks = await Promise.all(
+      candidates.map(async (cand) => {
+        try {
+          const resp = await safeFetchPublic(cand, {
+            timeoutMs: 4500,
+            maxBytes: 512 * 1024,
+            maxRedirects: 3,
+            headers: { Accept: 'text/html' },
+          });
+          if (resp.ok && pageMatchesCompany(companyName, resp.text)) {
+            return new URL(resp.finalUrl).origin;
+          }
+        } catch {
+          // Candidate invalid
         }
-      } catch {
-        // Candidate invalid
-      }
-    }
+        return '';
+      }),
+    );
+    foundWebsite = checks.find(Boolean) || '';
   }
 
   return { website: foundWebsite, phone: foundPhone, email: foundEmail };

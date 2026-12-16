@@ -829,13 +829,17 @@ export default function App() {
       if (autoFindContacts && freshLeads.length > 0) {
         setHunting(false);
         const enrichBatch =
-          freshLeads.length > 40
-            ? freshLeads.filter((l) => !l.phone_digits).slice(0, 24)
+          freshLeads.length > 64
+            ? freshLeads.filter((l) => !l.phone_digits).slice(0, 64)
             : freshLeads;
         const contactRes = await enrichLeadsContacts(enrichBatch, `Step 2/2: ${step1Summary} `);
+        const phoneHint =
+          smsInBatch + contactRes.phones < 15 && !smsPhonePriority
+            ? ' Tip: Check "SMS Phone-Ready Only" for direct phone portals (TX/NY/FL) or click "Find Missing Contacts" for more.'
+            : '';
         setBannerMessage({
           type: 'info',
-          text: `${step1Summary} Enriched ${contactRes.enriched} extra leads (${contactRes.phones} phones, ${contactRes.emails} emails). Saved to SQLite & ready for export.${warnText}`,
+          text: `${step1Summary} Enriched ${contactRes.enriched} extra leads (${contactRes.phones} phones, ${contactRes.emails} emails). Saved to SQLite & ready for export.${phoneHint}${warnText}`,
         });
       } else {
         setBannerMessage({
@@ -855,14 +859,14 @@ export default function App() {
   };
 
   const handleEnrichMissingContacts = async () => {
-    const missing = filteredLeads.filter(
-      (l) => !l.business_email || !l.business_phone || !l.website || !l.project_name || !l.city,
-    );
+    const missing = filteredLeads
+      .filter((l) => !l.business_email || !l.business_phone || !l.website || !l.project_name || !l.city)
+      .sort((a, b) => Number(Boolean(a.phone_digits)) - Number(Boolean(b.phone_digits)));
     if (missing.length === 0) {
       setBannerMessage({ type: 'info', text: 'All visible leads already have website, contact, and project details.' });
       return;
     }
-    const res = await enrichLeadsContacts(missing.slice(0, 100), 'Batch enrichment: ');
+    const res = await enrichLeadsContacts(missing.slice(0, 160), 'Batch enrichment: ');
     await refreshFromDb();
     setBannerMessage({
       type: 'info',
